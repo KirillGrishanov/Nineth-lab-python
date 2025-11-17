@@ -1,0 +1,27 @@
+[
+    {
+        "day": 1,
+        "temperature": 5.5,
+        "precipitation": 10.0
+    },
+    {
+        "day": 3,
+        "temperature": -2.0,
+        "precipitation": 15.0
+    },
+    {
+        "day": 4,
+        "temperature": 0.0,
+        "precipitation": 8.0
+    },
+    {
+        "day": 5,
+        "temperature": 7.0,
+        "precipitation": 0.0
+    },
+    {
+        "day": 6,
+        "temperature": -3.0,
+        "precipitation": 2.0
+    }
+]
